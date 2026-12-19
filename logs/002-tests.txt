@@ -1,0 +1,61 @@
+
+up to date in 263ms
+structural-fem-engine@1.0.0 clean-build
+└── (empty)
+
+
+> structural-fem-engine@1.0.0 build
+> node scripts/build.js
+
+
+> structural-fem-engine@1.0.0 test
+> node --test tests/*.test.js
+
+✔ built UI events, file contents, editor error recovery and view state (159.545807ms)
+✔ EA/L, reaction, energy, strain and yield ratio (2.302487ms)
+✔ symmetric space pyramid, vertical load (0.518564ms)
+✔ inclined bar loaded in a single free direction (0.276253ms)
+✔ force, moment and strain energy closure (7.617791ms)
+✔ reversing connectivity leaves stresses invariant (2.593481ms)
+✔ global symmetry and rigid translations (2.200394ms)
+✔ load reversal, superposition and linearity (0.245587ms)
+✔ restrained load and no free coordinates (0.204605ms)
+✔ refinement preserves constant strain (4.097646ms)
+✔ inverse stiffness sensitivity (0.461228ms)
+✔ unloaded mechanism detected (0.49516ms)
+✔ dependent directions despite nonzero diagonal (0.154971ms)
+✔ near mechanism fails safely (0.327229ms)
+✔ reject coincident (0.17422ms)
+✔ reject connectivity (0.179979ms)
+✔ reject type (0.137255ms)
+✔ reject modulus (0.14706ms)
+✔ reject area (0.098006ms)
+✔ reject yield (0.119649ms)
+✔ reject force (0.151216ms)
+✔ reject coordinate (0.173599ms)
+✔ reject restraint (0.145667ms)
+✔ reject incomplete (0.10726ms)
+✔ CSV fields and row counts (0.527657ms)
+✔ CLI returns parseable JSON and fails on missing input (183.188251ms)
+✔ reuse across unrelated RHS without mutation (12.409764ms)
+✔ analytical vertical bar with fixed ballast and asymmetric receiving limit (2.536486ms)
+✔ peak witness conserves weight and agrees with direct FEM (23.234062ms)
+✔ zero and saturated budgets, already past limit and unattainable limit (18.696509ms)
+✔ every discrete allocation in a three-station grid lies inside the signed bounds (51.294253ms)
+✔ invalid cargo inputs and mechanisms rejected (1.606949ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 379.235263
+PASS clean install, references, batch and CLI replay
+
+Phase two
+Preview response matched the built HTML plus Vercel feedback script. Fetched script passed the DOM adapter.
+GitHub Actions 50530897156 passed the full browser exercise, reference checks and benchmark assertions.
+GitHub Actions 50531192426 passed a fresh anonymous browser visit and exact production response digest check.
+Public production SHA256 c9e94fe0d65bb7f636165c8f471a1ac7a937cf1e72cffeacc2ada591cc777bfb
+Supabase unavailable. No SQL executed.

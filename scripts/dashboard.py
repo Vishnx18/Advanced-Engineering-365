@@ -33,6 +33,9 @@ for r in reversed(history):
     <h2>{name}</h2><p>{escape(' · '.join(r['technologies']))}</p>
     <p><b>{r['tests']} local tests passed</b> · {escape(r['metrics'])}</p>
     <p class="hint">Remote CI {escape(r['ci'])} · Browser {escape(r.get('browser','n/a'))} · AI-assisted</p>"""
+    if r.get("live_url"):
+        html+=f'<a href="{escape(r["live_url"])}">Live study</a>'
+        html+=f'<p class="hint">Vercel {escape(r["vercel"])} · Supabase {escape(r["supabase"])}</p>'
     if r.get("commit_url"):
         html+=f'<a href="{escape(r["commit_url"])}">Verified commit</a>'
         html+=f'<a href="https://github.com/Vishnx18/{name}">Public project</a>'

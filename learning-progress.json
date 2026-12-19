@@ -2,7 +2,23 @@
   "confirmed_activities": [],
   "personal_contributions": [],
   "pending": [
-    {"day":1,"task":"Derive PL/(EA), predict the doubled-load response, then remove one lateral support and explain why solving fails."}
+    {
+      "day": 1,
+      "task": "Derive PL/(EA), predict the doubled-load response, then remove one lateral support and explain why solving fails."
+    },
+    {
+      "day": 2,
+      "task": "Reconstruct the first cargo crossing, verify the half-L1 constraint and explain why total moment may change."
+    }
   ],
-  "ai_work": [{"day":1,"scope":"Implementation, execution, validation, documentation, rendering and tracker setup"}]
+  "ai_work": [
+    {
+      "day": 1,
+      "scope": "Implementation, execution, validation, documentation, rendering and tracker setup"
+    },
+    {
+      "day": 2,
+      "scope": "Algorithm, optimization, reference validation, CLI, UI, documentation and release"
+    }
+  ]
 }

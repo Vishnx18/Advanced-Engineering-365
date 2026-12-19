@@ -14,3 +14,7 @@ Local tests cover lock contention, stale claims, replay after failure, duplicate
 ### Day 001 publication
 
 Both public repositories now exist under Vishnx18. The initial archive records local history. Each initial remote repository was initialized with a README for the GitHub connector. Consequently local and remote commit IDs differ despite verified matching file trees for the corresponding snapshots. Use the actual remote main as parent for remote updates, checking for intervening user changes. The project record pins the first passing implementation commit. The subsequent report and workflow update does not change the solver.
+
+### Day 002 release checks
+
+Evaluate originality before selecting extensions. Compare public GitHub results, products, papers and portfolio work, document exact searches and missing capabilities in NOVELTY.md and validate the difference. Defer equivalent or unsubstantiated releases. Check the dedicated Vercel project under a verified free account, preview the exact bundle and exercise controls before promoting. Verify production without credentials against the tested artifact. Record independent GitHub, Vercel and Supabase status. Retry pending services on later runs. Supabase setup requires a free dedicated resource and passing isolation tests. Keep local downloads working independently.
