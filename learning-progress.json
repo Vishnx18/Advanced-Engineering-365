@@ -1,0 +1,8 @@
+{
+  "confirmed_activities": [],
+  "personal_contributions": [],
+  "pending": [
+    {"day":1,"task":"Derive PL/(EA), predict the doubled-load response, then remove one lateral support and explain why solving fails."}
+  ],
+  "ai_work": [{"day":1,"scope":"Implementation, execution, validation, documentation, rendering and tracker setup"}]
+}

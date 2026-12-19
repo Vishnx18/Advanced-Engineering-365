@@ -1,0 +1,50 @@
+
+up to date in 228ms
+structural-fem-engine@1.0.0 clean-worktree
+└── (empty)
+
+
+> structural-fem-engine@1.0.0 build
+> node scripts/build.js
+
+
+> structural-fem-engine@1.0.0 test
+> node --test tests/*.test.js
+
+✔ built UI events, file contents, editor error recovery and view state (147.669923ms)
+✔ EA/L, reaction, energy, strain and yield ratio (3.389751ms)
+✔ symmetric space pyramid, vertical load (1.204132ms)
+✔ inclined bar loaded in a single free direction (0.547544ms)
+✔ force, moment and strain energy closure (15.932395ms)
+✔ reversing connectivity leaves stresses invariant (3.515871ms)
+✔ global symmetry and rigid translations (1.13602ms)
+✔ load reversal, superposition and linearity (0.312039ms)
+✔ restrained load and no free coordinates (0.237838ms)
+✔ refinement preserves constant strain (5.393525ms)
+✔ inverse stiffness sensitivity (0.403186ms)
+✔ unloaded mechanism detected (0.668266ms)
+✔ dependent directions despite nonzero diagonal (0.21264ms)
+✔ near mechanism fails safely (0.235324ms)
+✔ reject coincident (0.172469ms)
+✔ reject connectivity (0.079019ms)
+✔ reject type (0.11959ms)
+✔ reject modulus (0.076105ms)
+✔ reject area (0.055593ms)
+✔ reject yield (0.128153ms)
+✔ reject force (0.107271ms)
+✔ reject coordinate (0.121433ms)
+✔ reject restraint (0.077256ms)
+✔ reject incomplete (0.075844ms)
+✔ CSV fields and row counts (0.516097ms)
+✔ CLI returns parseable JSON and fails on missing input (178.942401ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 26
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 341.567527
+   91 solution-members.csv
+   25 solution-nodes.csv
+  116 total
