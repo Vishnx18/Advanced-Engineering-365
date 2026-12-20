@@ -1,0 +1,28 @@
+
+> truss-gauge-planner@1.0.0 test
+> node --test tests/*.test.js
+
+✔ bundled application controls, replay and download (469.163961ms)
+✔ all 4-channel integer contrasts including tied extrema (3.169502ms)
+✔ common bias removes absolute level (0.170236ms)
+✔ one axial bar solves PL/EA (0.655877ms)
+✔ FE immutability and equilibrium (1.897116ms)
+✔ layout regression (0.15298ms)
+✔ resolve near ties by secondary score (25.370177ms)
+✔ every returned worst case admits both explanations only at the boundary or above (113.667103ms)
+✔ unknown offset leaves unique fault location below radius (1.081949ms)
+✔ load scales the threshold (38.421091ms)
+✔ reject sites (2.070868ms)
+✔ reject faults (1.513258ms)
+✔ reject loss (1.848634ms)
+✔ reject count (33.375523ms)
+✔ reject mechanism and nonfinite readings (1.092745ms)
+✔ CLI repeatability (270.791885ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 704.447399

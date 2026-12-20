@@ -10,6 +10,7 @@ Each milestone has its own public repository, standalone build, demo and verific
 |---|---|---|---|
 |001|[Structural-FEM-Engine](https://github.com/Vishnx18/Structural-FEM-Engine) · [Live solver](https://structural-fem-engine.vercel.app/)|[26 local tests](logs/001-tests.txt) · [Benchmarks](benchmark-results/001.json) · [Daily report](daily-reports/001.md)|[CI passed](https://github.com/Vishnx18/Structural-FEM-Engine/actions/runs/50442884305) · [Commit](https://github.com/Vishnx18/Structural-FEM-Engine/commit/e2acf253739eef574d2854c5a3bc610da82fca01)|
 |002|[Truss-Cargo-Optimizer](https://github.com/Vishnx18/Truss-Cargo-Optimizer) · [Live cargo study](https://truss-cargo-optimizer.vercel.app/#cargo)|[32 local tests](logs/002-standalone.txt) · [360 LP checks](benchmark-results/002-reference.json) · [Daily report](daily-reports/002.md)|[CI passed](https://github.com/Vishnx18/Truss-Cargo-Optimizer/actions/runs/50632843532) · [Commit](https://github.com/Vishnx18/Truss-Cargo-Optimizer/commit/1522fa3ee865a0a8f8e7672b25c2a2a855d14d76)|
+|003|[Truss-Gauge-Planner](https://github.com/Vishnx18/Truss-Gauge-Planner) · [Live planner](https://truss-gauge-planner.vercel.app/)|[16 local tests](logs/003-tests.txt) · [720 LP checks](benchmark-results/003-reference.json) · [Report](daily-reports/003.md)|[CI passed](https://github.com/Vishnx18/Truss-Gauge-Planner/actions/runs/50671354279) · [Commit](https://github.com/Vishnx18/Truss-Gauge-Planner/commit/75051b6b44f62339d214f27ea48dc40341829d73)|
 
 **Day 001** · [Video](https://github.com/Vishnx18/Structural-FEM-Engine/blob/main/assets/Truss-Demo.mp4) · [PDF](https://github.com/Vishnx18/Structural-FEM-Engine/blob/main/docs/Truss-Report.pdf) · [Practice](https://github.com/Vishnx18/Structural-FEM-Engine/blob/main/LEARN.md) · [Interview](https://github.com/Vishnx18/Structural-FEM-Engine/blob/main/INTERVIEW.md)
 
@@ -19,7 +20,7 @@ Start with index.html after extracting the complete archive. Local project links
 
 | Domain | Technologies | Verification | Learning |
 |---|---|---|---|
-| Computational mechanics | JavaScript · Node · Python · NumPy · SciPy | 26 solver tests on Day 001, 32 tests and 360 LP checks on Day 002, Chromium on both | 0 personal tasks confirmed |
+| Computational mechanics | JavaScript · Node · Python · NumPy · SciPy | 26 solver tests on Day 001, 32 tests and 360 LP checks on Day 002, 16 tests and 720 LP checks on Day 003, Chromium on all three | 0 personal tasks confirmed |
 
 The 480-DOF case took 8.75 ms for sparse elimination and 35.83 ms for the dense baseline, both medians over 15 runs. Dense was faster for 60 DOF. [Compare all measurements](benchmark-results/001.json) and [inspect the architecture](https://github.com/Vishnx18/Structural-FEM-Engine/blob/main/ARCHITECTURE.md).
 
@@ -29,6 +30,12 @@ The 480-DOF case took 8.75 ms for sparse elimination and 35.83 ms for the dense 
 
 ## 002 · Conserved cargo study
 
-[Open the 3D cargo study](https://truss-cargo-optimizer.vercel.app/#cargo). Try to reach 32.5 MPa by moving cargo without changing the total. [Release evidence](daily-reports/002.md) includes an independent LP comparison. The 3.18× median improvement applies to a nine-vector solution batch. The application uses local JSON export. [Supabase](supabase/README.md) holds the verified records, benchmarks and synthetic runs for both releases. Personal cloud saves are disabled.
+[Open the 3D cargo study](https://truss-cargo-optimizer.vercel.app/#cargo). Try to reach 32.5 MPa by moving cargo without changing the total. [Release evidence](daily-reports/002.md) includes an independent LP comparison. The 3.18× median improvement applies to a nine-vector solution batch. The application uses local JSON export. [Supabase](supabase/README.md) holds the verified records, benchmarks and synthetic runs for all three releases. Personal cloud saves are disabled.
 
 ![Cargo study from Chromium](assets/Cargo-Study.png)
+
+## 003 · Which gauge can go offline?
+
+[Try the five-gauge study](https://truss-gauge-planner.vercel.app/) at ±0.60 µε and switch placement methods. The robust layout distinguishes all modeled fault locations after any single known outage at this bound. A layout optimized for intact readings admits an ambiguity. At six gauges the advantage disappears. [Proof and limits](https://github.com/Vishnx18/Truss-Gauge-Planner/blob/main/THEORY.md) · [Source](https://github.com/Vishnx18/Truss-Gauge-Planner/commit/48e4a24d05cc293325cefd7f60cafa4a881a80e2) · [Interview](interview-preparation/003.md)
+
+![Synthetic layout search rendered in Chromium](https://github.com/Vishnx18/Truss-Gauge-Planner/raw/main/assets/study.png)

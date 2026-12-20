@@ -9,6 +9,10 @@
     {
       "day": 2,
       "task": "Reconstruct the first cargo crossing, verify the half-L1 constraint and explain why total moment may change."
+    },
+    {
+      "day": 3,
+      "task": "For [1,4,9] versus [0,0,0], derive the 2 µε ambiguity boundary. Delete the last gauge and reconstruct the 0.75 µε midpoint."
     }
   ],
   "ai_work": [
@@ -19,6 +23,10 @@
     {
       "day": 2,
       "scope": "Algorithm, optimization, reference validation, CLI, UI, documentation and release"
+    },
+    {
+      "day": 3,
+      "scope": "Finite-element catalogue, gauge design, inverse replay, web app, verification and documentation"
     }
   ]
 }

@@ -22,3 +22,7 @@ The first two tables hold sanitized public material. Private runs derive ownersh
 4. Run python3 scripts/release_sql.py DAY with the integer day. Review the generated transaction before executing it through the authorized Supabase connection. Never paste privileged keys into the client or repository. Repeating an identical payload is safe. A mismatch aborts the transaction and requires investigation. Verify the stored fields under the anonymous role, then record the outcome in the journal.
 
 [Supabase row security](https://supabase.com/docs/guides/database/postgres/row-level-security) · [Data API permissions](https://supabase.com/docs/guides/api/securing-your-api)
+
+## 21 December 2026
+
+Day 003 adds a public five-gauge study. The example identifies the pinned bridge fixture and includes the study parameters, chosen member IDs, margins, selected outage and shared reading. The same two migrations apply. An anonymous-role query returned one matching record, including the benchmark series. CI now replays all three imports and tests rejection of a conflicting Day 003 entry.
