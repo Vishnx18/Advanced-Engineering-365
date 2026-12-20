@@ -1,5 +1,4 @@
 -- Apply only to a dedicated portfolio database. Deliberately fail on name collision.
-begin;
 create table public.engineering365_releases (
   day integer primary key check (day > 0),
   project text not null,
@@ -26,4 +25,3 @@ create policy own_reads on public.engineering365_runs for select to authenticate
 create policy own_writes on public.engineering365_runs for insert to authenticated
   with check (owner_id=(select auth.uid()) and exists (
     select 1 from public.engineering365_releases r where r.day=engineering365_runs.day and r.published));
-commit;

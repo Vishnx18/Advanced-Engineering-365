@@ -29,6 +29,6 @@ The 480-DOF case took 8.75 ms for sparse elimination and 35.83 ms for the dense 
 
 ## 002 · Conserved cargo study
 
-[Open the 3D cargo study](https://truss-cargo-optimizer.vercel.app/#cargo). Try to reach 32.5 MPa by moving cargo without changing the total. [Release evidence](daily-reports/002.md) includes an independent LP comparison. The 3.18× median improvement applies to a nine-vector solution batch. The application uses local JSON export. Supabase is pending connection.
+[Open the 3D cargo study](https://truss-cargo-optimizer.vercel.app/#cargo). Try to reach 32.5 MPa by moving cargo without changing the total. [Release evidence](daily-reports/002.md) includes an independent LP comparison. The 3.18× median improvement applies to a nine-vector solution batch. The application uses local JSON export. [Supabase](supabase/README.md) holds the verified records, benchmarks and synthetic runs for both releases. Personal cloud saves are disabled.
 
 ![Cargo study from Chromium](assets/Cargo-Study.png)

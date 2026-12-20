@@ -29,7 +29,7 @@
       "workflow": "https://github.com/Vishnx18/Structural-FEM-Engine/actions/runs/50442884305",
       "live_url": "https://structural-fem-engine.vercel.app/",
       "vercel": "verified integrated release",
-      "supabase": "pending connection"
+      "supabase": "verified release, benchmarks and synthetic example"
     },
     {
       "name": "Truss-Cargo-Optimizer",
@@ -59,7 +59,7 @@
       "workflow": "https://github.com/Vishnx18/Truss-Cargo-Optimizer/actions/runs/50632843532",
       "live_url": "https://truss-cargo-optimizer.vercel.app/#cargo",
       "vercel": "verified signed out",
-      "supabase": "pending connection",
+      "supabase": "verified release, benchmarks and synthetic example",
       "day": 2,
       "date": "2026-12-20"
     }
@@ -97,6 +97,18 @@
       "original_commit": "https://github.com/Vishnx18/Structural-FEM-Engine/commit/b90af941f7131ae52eda7d6f9477c6eab530d14d",
       "original_workflow": "https://github.com/Vishnx18/Structural-FEM-Engine/actions/runs/50531192426",
       "commit_url": "https://github.com/Vishnx18/Truss-Cargo-Optimizer/commit/1522fa3ee865a0a8f8e7672b25c2a2a855d14d76"
+    },
+    {
+      "at": "2026-12-20T19:42:23.977770+05:30",
+      "event": "supabase_verified",
+      "days": [
+        1,
+        2
+      ],
+      "releases": 2,
+      "examples": 2,
+      "private_test_rows_retained": 0,
+      "verification": "PostgreSQL roles, two synthetic subjects, full anonymous readback"
     }
   ],
   "active": null

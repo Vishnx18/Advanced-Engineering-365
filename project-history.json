@@ -28,7 +28,7 @@
     "workflow": "https://github.com/Vishnx18/Structural-FEM-Engine/actions/runs/50442884305",
     "live_url": "https://structural-fem-engine.vercel.app/",
     "vercel": "verified integrated release",
-    "supabase": "pending connection"
+    "supabase": "verified release, benchmarks and synthetic example"
   },
   {
     "name": "Truss-Cargo-Optimizer",
@@ -58,7 +58,7 @@
     "workflow": "https://github.com/Vishnx18/Truss-Cargo-Optimizer/actions/runs/50632843532",
     "live_url": "https://truss-cargo-optimizer.vercel.app/#cargo",
     "vercel": "verified signed out",
-    "supabase": "pending connection",
+    "supabase": "verified release, benchmarks and synthetic example",
     "day": 2,
     "date": "2026-12-20"
   }

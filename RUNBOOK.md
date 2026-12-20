@@ -22,3 +22,7 @@ Evaluate originality before selecting extensions. Compare public GitHub results,
 ### Standalone releases
 
 The canonical Day 002 project is Truss-Cargo-Optimizer. Earlier integrated commits in Structural-FEM-Engine are preserved as historical evidence. The split adds no milestone. Use release-state.json for current remote tips, and keep separate per-project demo addresses. Each future day requires a new name even when the underlying method reuses a verified module.
+
+### Portfolio database
+
+Reuse only the dedicated Advanced-Engineering-365 project identified in the private release-state.json. Verify organization, free capacity and migration history before writes. Follow supabase/README.md. After remote CI succeeds, persist sanitized release data and one reproducible example per day, then compare a fresh anonymous-role read with the payload. If access fails, preserve the queued input, record the blocker and continue independent publication. Do not recreate the project or use a paid branch.

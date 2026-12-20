@@ -1,5 +1,24 @@
-# Pending database integration
+# Engineering 365 database
 
-The Supabase connector was unavailable on 20 December. No cloud database was accessed or provisioned. SQL here is unapplied and its policy tests are unexecuted. The app has no remote save button. Export JSON locally.
+On 20 December 2026 the dedicated Mumbai project accepted two versioned migrations. The release registry contains Days 001 and 002 with their project names, pinned GitHub commits, dates, categories, demo links, test counts, benchmarks and independent reference results. Each has one synthetic solver run. Replaying the import twice produced two releases and two examples. We compared every field read under the anonymous database role against the source payload. Both matched.
 
-On a later run, verify a dedicated free project and capacity. Run the versioned migration and rollback-only tests in an isolated test database with two synthetic users. Only after every assertion passes should the migration be applied to the dedicated target and sanitized benchmark rows imported through a restricted server process. Confirm anonymous access to published rows and authenticated isolation using separate actual sessions before wiring storage to the UI. Do not embed privileged keys or test identities in the client.
+## Access model
+
+| Relation | Anonymous | Signed in |
+|---|---|---|
+| engineering365_releases | Published rows only | Same |
+| engineering365_examples | Examples of published releases only | Same |
+| engineering365_runs | No access | Read own rows, insert day and parameters for published releases |
+
+The first two tables hold sanitized public material. Private runs derive ownership from the authenticated subject. Parameters must be JSON objects up to 16 KiB in their Postgres text representation. Public clients have no permission to edit release data. The demos still export locally. They collect no login or simulation data for this database.
+
+[Policy checks](tests/access.sql) passed in a rollback-only rehearsal and again on the migrated instance. Two temporary JWT subjects exercised owner reads, peer isolation, spoof prevention, draft denial and size limits with real PostgreSQL roles. No identities or private test runs remained. The security advisor reported zero findings at check time. Two unused indexes on the empty private table were retained for ownership and foreign-key queries. Separate browser logins and HTTP API traffic remain untested. Verify actual auth sessions and owner isolation before enabling personal cloud saves.
+
+## Reproduce and extend
+
+1. Use the chronological migrations once on an empty dedicated Supabase project. Match the migration history before any retry. The earlier unapplied draft was renamed to match its assigned remote version. Never run the CI bootstrap on a hosted database.
+2. In CI, a disposable PostgreSQL service provides a minimal auth schema and UID function using [bootstrap.sql](tests/bootstrap.sql). The workflow applies the migrations, runs policy tests and checks duplicate and conflicting imports. It needs no production credentials.
+3. For each new verified release, review benchmark-results/NNN.json, benchmark-results/NNN-reference.json and supabase/examples/NNN.json. Include only public synthetic or licensed, sanitized data. The first two samples come from the bar CLI and the cargo CLI on their default cases. The latter stores the complete input and the peak and first-crossing summaries. The timing series for Day 002 is the original integrated measurement. Its separate packaging benchmark remains in benchmark-results/002-standalone.json.
+4. Run python3 scripts/release_sql.py DAY with the integer day. Review the generated transaction before executing it through the authorized Supabase connection. Never paste privileged keys into the client or repository. Repeating an identical payload is safe. A mismatch aborts the transaction and requires investigation. Verify the stored fields under the anonymous role, then record the outcome in the journal.
+
+[Supabase row security](https://supabase.com/docs/guides/database/postgres/row-level-security) · [Data API permissions](https://supabase.com/docs/guides/api/securing-your-api)
