@@ -22,10 +22,17 @@ def write(path, value):
     os.replace(stage, path)
 
 
+def check_repository_names(names):
+    keys = [name.casefold() for name in names]
+    if len(set(keys)) != len(keys) or "advanced-engineering-365" in keys:
+        raise ValueError("Each milestone requires a separate project repository")
+
+
 def indexes(root, state):
     rows = state["milestones"]
     assert [r["day"] for r in rows] == list(range(1, len(rows)+1))
     assert len(set(r["date"] for r in rows)) == len(rows)
+    check_repository_names([r["name"] for r in rows])
     flagships = sorted({r["flagship_id"] for r in rows if r.get("flagship_id")})
     return {"project-history.json": rows,
             "progress.json": {"target":365, "local_verified_milestones":len(rows),
@@ -71,6 +78,7 @@ def run(root, action, now, token=None, data=None):
                         raise ValueError("Verified evidence required")
                     if any(r["milestone"]==data["milestone"] for r in rows):
                         raise ValueError("Duplicate milestone")
+                    check_repository_names([r["name"] for r in rows] + [data["name"]])
                     if not (root/data["report"]).is_file():
                         raise ValueError("Missing daily report")
                     rows.append({**data,"day":claim["day"],"date":claim["date"]})

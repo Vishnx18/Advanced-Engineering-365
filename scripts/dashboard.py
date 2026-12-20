@@ -47,5 +47,5 @@ for r in reversed(history):
         if path:
             html+=f'<a href="{base}{escape(path)}">{label}</a>'
     html+=f'<a href="{escape(r["report"])}">Daily report</a></article>'
-html+='<p class="hint">Local milestones and published releases are counted separately. Open the local links after extracting both directories together.</p></html>'
+html+='<p class="hint">Local milestones and published releases are counted separately. Open the local links after extracting the master and project directories together.</p></html>'
 (root/"index.html").write_text(html)

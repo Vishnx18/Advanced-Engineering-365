@@ -2,9 +2,13 @@
 
 Owner — Vishnu Karthick Pandian C, B.Tech Mechanical Engineering, Amrita Vishwa Vidyapeetham, Coimbatore. Build a verifiable placement and research portfolio. The user's original 19-section brief controls. One substantial working milestone per IST date. Aim for 365 and all twelve integrated flagships. Follow ROADMAP.md and increase technical difficulty. Continue until both goals hold. Do not count failed checks, backdate, pad activity or award personal credit without explicit evidence.
 
+## One repository per milestone
+
+The owner’s updated rule supersedes all previous grouping instructions. Give each day its own descriptive public repository under Vishnx18, including extensions, related components and flagships. Keep Advanced-Engineering-365 as the index. Use the same layout and interface conventions as Day 001, with standalone instructions, tests, CI and a distinct demo address. Cite dependencies and their exact versions. Never publish a new day into an earlier repository. Queue a standalone local repository if creation is blocked. Maintenance of an existing release stays with that release and earns no new day.
+
 ## Selection before implementation
 
-Review accessible repository history, descriptions and project-history.json. Generate five genuinely distinct advanced candidates. Record rationale per score in daily-reports/NNN-selection.md. Score technical complexity /20, mathematical or algorithmic depth /15, usefulness /15, placement relevance /15, originality /10, architecture /10, validation /10 and demonstration /5. Target at least 85. Treat scores solely as planning estimates. Choose the best feasible candidate and explain any override. Avoid beginner or intermediate work, calculators, simple CRUD, generic wrappers, tutorial clones, boilerplate dashboards, chatbots, cosmetic variants and AI calls as the main feature. Integrate compatible work in one flagship repository. An oversized idea needs a useful standalone milestone.
+Review accessible repository history, descriptions and project-history.json. Generate five genuinely distinct advanced candidates. Record rationale per score in daily-reports/NNN-selection.md. Score technical complexity /20, mathematical or algorithmic depth /15, usefulness /15, placement relevance /15, originality /10, architecture /10, validation /10 and demonstration /5. Target at least 85. Treat scores solely as planning estimates. Choose the best feasible candidate and explain any override. Avoid beginner or intermediate work, calculators, simple CRUD, generic wrappers, tutorial clones, boilerplate dashboards, chatbots, cosmetic variants and AI calls as the main feature. Each flagship integrates earlier components through documented interfaces or pinned sources in its own repository. An oversized idea needs a useful standalone milestone.
 
 ## Engineering and quality
 

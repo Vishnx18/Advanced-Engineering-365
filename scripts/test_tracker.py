@@ -46,6 +46,16 @@ class TrackerTest(unittest.TestCase):
         self.now+=timedelta(days=1)
         self.assertEqual(self.call("claim")["day"],1)
 
+    def test_separate_repositories(self):
+        self.call("finish",self.call("claim")["run"],self.data)
+        self.now+=timedelta(days=1)
+        token=self.call("claim")["run"]
+        for name in ["test","TEst","Advanced-Engineering-365"]:
+            with self.assertRaisesRegex(ValueError,"separate project repository"):
+                self.call("finish",token,dict(self.data,name=name,milestone="second"))
+        self.call("finish",token,dict(self.data,name="new-project",milestone="second"))
+        self.assertEqual(self.call("check"),"consistent")
+
     def test_duplicate(self):
         self.call("finish",self.call("claim")["run"],self.data)
         self.now+=timedelta(days=1)

@@ -1,0 +1,88 @@
+
+> truss-cargo-optimizer@1.0.0 test
+> node --test tests/*.test.js
+
+✔ built UI events, file contents, editor error recovery and view state (202.217156ms)
+✔ EA/L, reaction, energy, strain and yield ratio (2.530836ms)
+✔ symmetric space pyramid, vertical load (0.903799ms)
+✔ inclined bar loaded in a single free direction (0.425369ms)
+✔ force, moment and strain energy closure (9.259358ms)
+✔ reversing connectivity leaves stresses invariant (3.974818ms)
+✔ global symmetry and rigid translations (1.577353ms)
+✔ load reversal, superposition and linearity (0.31931ms)
+✔ restrained load and no free coordinates (0.289015ms)
+✔ refinement preserves constant strain (4.061729ms)
+✔ inverse stiffness sensitivity (0.53857ms)
+✔ unloaded mechanism detected (0.661014ms)
+✔ dependent directions despite nonzero diagonal (0.178609ms)
+✔ near mechanism fails safely (0.230256ms)
+✔ reject coincident (0.191678ms)
+✔ reject connectivity (0.121212ms)
+✔ reject type (0.168674ms)
+✔ reject modulus (0.12017ms)
+✔ reject area (0.115704ms)
+✔ reject yield (0.13933ms)
+✔ reject force (0.135093ms)
+✔ reject coordinate (0.104457ms)
+✔ reject restraint (0.129485ms)
+✔ reject incomplete (0.109855ms)
+✔ CSV fields and row counts (0.688285ms)
+✔ CLI returns parseable JSON and fails on missing input (157.632403ms)
+✔ reuse across unrelated RHS without mutation (12.294332ms)
+✔ analytical vertical bar with fixed ballast and asymmetric receiving limit (1.851865ms)
+✔ peak witness conserves weight and agrees with direct FEM (29.251822ms)
+✔ zero and saturated budgets, already past limit and unattainable limit (17.996734ms)
+✔ every discrete allocation in a three-station grid lies inside the signed bounds (42.674546ms)
+✔ invalid cargo inputs and mechanisms rejected (2.402073ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 341.35535
+{
+  "signed_extrema": 180,
+  "inverse_programs": 180,
+  "reachable": 4,
+  "max_error_Pa": 3.0919909477233887e-07,
+  "first_transfer_error_N": 2.8467184165492654e-10,
+  "first": {
+    "member": 18,
+    "sign": 1,
+    "moved": 7249.464508452728,
+    "weights": [
+      2250.5354915472717,
+      500,
+      5000,
+      5000,
+      5000,
+      5000,
+      12249.46450845273,
+      5000
+    ],
+    "replayStress": 32499999.99999999,
+    "residual": 5.001592573344836e-10
+  },
+  "peak": {
+    "member": 18,
+    "sign": 1,
+    "ratio": 0.13993690692581057,
+    "stress": 34984226.731452644,
+    "weights": [
+      500,
+      500,
+      5000,
+      2000,
+      5000,
+      5000,
+      14000,
+      8000
+    ],
+    "moved": 12000,
+    "replayStress": 34984226.731452644,
+    "residual": 1.0915843114578182e-09
+  },
+  "nominal_abs_peak_Pa": 27649469.545996338
+}
