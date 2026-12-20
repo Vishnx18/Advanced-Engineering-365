@@ -1,0 +1,35 @@
+name: Portfolio PostgreSQL isolation
+on:
+  push:
+    paths:
+      - 'supabase/**'
+      - '.github/workflows/portfolio-rls.yml'
+permissions:
+  contents: read
+jobs:
+  isolation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Exercise migration and synthetic access policies
+        run: |
+          set -euo pipefail
+          sudo systemctl start postgresql
+          sudo -u postgres createdb portfolio_test
+          sudo -u postgres psql -X -v ON_ERROR_STOP=1 -d portfolio_test <<'SQL'
+          create role anon nologin;
+          create role authenticated nologin;
+          create schema auth;
+          create table auth.users(id uuid primary key);
+          insert into auth.users values (gen_random_uuid()), (gen_random_uuid());
+          create function auth.uid() returns uuid language sql stable as $$
+            select nullif(current_setting('request.jwt.claim.sub',true),'')::uuid
+          $$;
+          grant usage on schema auth to authenticated,anon;
+          SQL
+          sudo -u postgres psql -X -v ON_ERROR_STOP=1 -d portfolio_test < supabase/migrations/202612200001_portfolio.sql
+          sudo -u postgres psql -X -v ON_ERROR_STOP=1 -d portfolio_test < supabase/tests/access.sql
+          echo 'Synthetic PostgreSQL access checks passed. No hosted Supabase project contacted.'
