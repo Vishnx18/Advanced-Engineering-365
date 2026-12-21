@@ -1,0 +1,14 @@
+{
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "states": 13,
+  "recipes": 260,
+  "independent_blocks": 93600,
+  "max_robust_error_ue": 2.7151718373641387e-13,
+  "max_exact_error_ue": 1.822542117224657e-12,
+  "max_stress_error_MPa": 1.7479351299698465e-12,
+  "winners": [
+    59,
+    104
+  ]
+}

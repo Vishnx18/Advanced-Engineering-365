@@ -13,6 +13,10 @@
     {
       "day": 3,
       "task": "For [1,4,9] versus [0,0,0], derive the 2 µε ambiguity boundary. Delete the last gauge and reconstruct the 0.75 µε midpoint."
+    },
+    {
+      "day": 4,
+      "task": "Center surviving contrasts [1,4,9] µε, derive the first overlap, then reproduce the shared reading for gauge 6 from the exported load study."
     }
   ],
   "ai_work": [
@@ -27,6 +31,10 @@
     {
       "day": 3,
       "scope": "Finite-element catalogue, gauge design, inverse replay, web app, verification and documentation"
+    },
+    {
+      "day": 4,
+      "scope": "Load design algorithm, numerical study, web app, independent checks, documentation and deployment"
     }
   ]
 }

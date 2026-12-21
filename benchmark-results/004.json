@@ -1,0 +1,33 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "basis": {
+    "warmups": 2,
+    "trials": 15,
+    "checksum": -354314.64532636735,
+    "median_ms": 90.4902709999999,
+    "min_ms": 75.60424799999987,
+    "max_ms": 212.45622500000013,
+    "peak_RSS_KiB": 122372
+  },
+  "direct": {
+    "warmups": 2,
+    "trials": 5,
+    "checksum": -354314.6453263673,
+    "median_ms": 3788.028242999997,
+    "min_ms": 2948.6635309999983,
+    "max_ms": 7309.607532,
+    "peak_RSS_KiB": 194308
+  },
+  "planner": {
+    "warmups": 2,
+    "trials": 15,
+    "checksum": 0.12735748105430034,
+    "median_ms": 109.98702400000002,
+    "min_ms": 89.74652300000002,
+    "max_ms": 308.86155599999984,
+    "peak_RSS_KiB": 131708
+  },
+  "forwardRatio": 41.86116585947678
+}

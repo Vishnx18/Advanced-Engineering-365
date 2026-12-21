@@ -26,3 +26,7 @@ The first two tables hold sanitized public material. Private runs derive ownersh
 ## 21 December 2026
 
 Day 003 adds a public five-gauge study. The example identifies the pinned bridge fixture and includes the study parameters, chosen member IDs, margins, selected outage and shared reading. The same two migrations apply. An anonymous-role query returned one matching record, including the benchmark series. CI now replays all three imports and tests rejection of a conflicting Day 003 entry.
+
+## 22 December 2026
+
+Day 004 uses the same two migrations. Its example stores a reference to the pinned geometry, load controls, optimal and nominal plans and the shared observation. The insert-only import matched an anonymous-role read field for field. PostgreSQL confirmed row-level security on all three tables, no anonymous write grants and no anonymous read grant on private runs. CI includes all four imports and a conflicting Day 004 entry. Personal cloud saves remain disabled.

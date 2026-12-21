@@ -1,0 +1,32 @@
+
+> truss-load-designer@1.0.0 test
+> node --test tests/*.test.js
+
+✔ bundled application controls, replay and download (1167.537043ms)
+✔ closed form range with one extreme removed (1.426541ms)
+✔ interior gain creates exact alias (0.204573ms)
+✔ constant signals and tied extrema (0.088181ms)
+✔ DC shift invariance and symmetry (0.099012ms)
+✔ analytic bar under one kN (1.000906ms)
+✔ equilibrium and immutable inputs (1.721393ms)
+✔ default winner and conservative cap (0.156145ms)
+✔ matches previous exact-force tip study (18.265319ms)
+✔ every witness meets the offset and error budgets (5.181183ms)
+✔ direct two-load equilibrium matches basis superposition (1.889914ms)
+✔ force scaling and uncertainty monotonicity (25.761419ms)
+✔ empty feasible set and invalid replay (12.947451ms)
+✔ reject gauges (0.358964ms)
+✔ reject nodes (0.055949ms)
+✔ reject loss (0.034418ms)
+✔ reject divisions (0.030486ms)
+✔ reject faults (0.019481ms)
+✔ reject bad measurements, controls and singular supports (1.401953ms)
+✔ CLI deterministic (847.099526ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1407.268168

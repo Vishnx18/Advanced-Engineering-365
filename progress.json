@@ -1,9 +1,9 @@
 {
   "target": 365,
-  "local_verified_milestones": 3,
-  "public_ci_verified": 3,
+  "local_verified_milestones": 4,
+  "public_ci_verified": 4,
   "flagships": [],
   "flagship_target": 12,
   "active": null,
-  "last_date": "2026-12-21"
+  "last_date": "2026-12-22"
 }
