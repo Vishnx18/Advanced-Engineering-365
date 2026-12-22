@@ -30,3 +30,7 @@ Day 003 adds a public five-gauge study. The example identifies the pinned bridge
 ## 22 December 2026
 
 Day 004 uses the same two migrations. Its example stores a reference to the pinned geometry, load controls, optimal and nominal plans and the shared observation. The insert-only import matched an anonymous-role read field for field. PostgreSQL confirmed row-level security on all three tables, no anonymous write grants and no anonymous read grant on private runs. CI includes all four imports and a conflicting Day 004 entry. Personal cloud saves remain disabled.
+
+## 23 December 2026
+
+Day 005 uses the existing migrations. The sample records the simulated input, selected designs, boundary speeds and worst support witnesses. A fresh anonymous-role read matched every field in the public release and example. Row-level security remained enabled on all three tables. The anonymous role has no private run read privileges and no table write grants. CI replays all five releases and checks a conflicting Day 005 import.

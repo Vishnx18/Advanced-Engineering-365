@@ -1,0 +1,75 @@
+{
+  "day": 5,
+  "name": "support-uncertainty",
+  "inputs": {
+    "spread": 0.25,
+    "forceN": 100,
+    "primaryMM": 2,
+    "strokeMM": 6
+  },
+  "outputs": {
+    "optimal": {
+      "id": 14,
+      "tune": 0.94,
+      "damping": 0.14,
+      "full": {
+        "peak": {
+          "rpm": 540,
+          "stiffness": 0.8897407530704694,
+          "primary": 1.6523834126216688,
+          "stroke": 5.3957967724147915,
+          "use": 0.8992994620691319,
+          "limit": "stroke"
+        },
+        "bands": [],
+        "width": 0
+      },
+      "ends": {
+        "peak": {
+          "rpm": 660,
+          "stiffness": 1.25,
+          "primary": 1.419043417021766,
+          "stroke": 3.9354516886708995,
+          "use": 0.709521708510883,
+          "limit": "primary"
+        },
+        "bands": [],
+        "width": 0
+      }
+    },
+    "baseline": {
+      "id": 20,
+      "tune": 0.98,
+      "damping": 0.14,
+      "full": {
+        "peak": {
+          "rpm": 540,
+          "stiffness": 0.9095109713211965,
+          "primary": 2.04445956041915,
+          "stroke": 5.727116082595639,
+          "use": 1.022229780209575,
+          "limit": "primary"
+        },
+        "bands": [
+          [
+            540,
+            541.5807635750547
+          ]
+        ],
+        "width": 1.5807635750546751
+      },
+      "ends": {
+        "peak": {
+          "rpm": 660,
+          "stiffness": 1.25,
+          "primary": 1.2499817324371665,
+          "stroke": 3.86158568317119,
+          "use": 0.643597613861865,
+          "limit": "stroke"
+        },
+        "bands": [],
+        "width": 0
+      }
+    }
+  }
+}

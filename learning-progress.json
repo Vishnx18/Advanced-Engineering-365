@@ -17,6 +17,10 @@
     {
       "day": 4,
       "task": "Center surviving contrasts [1,4,9] µε, derive the first overlap, then reproduce the shared reading for gauge 6 from the exported load study."
+    },
+    {
+      "day": 5,
+      "task": "For cartridge 20 at 540 RPM derive the critical stiffness multiplier and verify the 2.04446 mm primary amplitude. Repeat at 10% uncertainty."
     }
   ],
   "ai_work": [
@@ -35,6 +39,10 @@
     {
       "day": 4,
       "scope": "Load design algorithm, numerical study, web app, independent checks, documentation and deployment"
+    },
+    {
+      "day": 5,
+      "scope": "Vibration model, polynomial speed audit, numerical comparison, web application, documentation and publication"
     }
   ]
 }

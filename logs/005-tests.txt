@@ -1,0 +1,30 @@
+
+> damper-band-auditor@1.0.0 test
+> node --test tests/*.test.js
+
+✔ double root and two ends (1.842858ms)
+✔ constant and linear polynomials (0.138562ms)
+✔ static compliance and zero relative motion (0.203554ms)
+✔ resonant tuning ratio (0.610792ms)
+✔ all cartridges covered once (0.272337ms)
+✔ baseline misses interior stiffness (0.123141ms)
+✔ all threshold boundaries replay (0.524927ms)
+✔ no spread collapses both models (41.572156ms)
+✔ positive linear load scaling (0.854658ms)
+✔ envelope contains sampled values and classifies intervals (166.442793ms)
+✔ extreme limits (0.560318ms)
+✔ reject forceN (0.544647ms)
+✔ reject spread (0.058992ms)
+✔ reject primaryMM (0.033729ms)
+✔ reject strokeMM (0.034348ms)
+✔ reject invalid speed and damping (0.081753ms)
+✔ CLI round trip and failure (309.825842ms)
+✔ bundle controls and JSON (149.111166ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 909.005199
