@@ -34,3 +34,7 @@ Day 004 uses the same two migrations. Its example stores a reference to the pinn
 ## 23 December 2026
 
 Day 005 uses the existing migrations. The sample records the simulated input, selected designs, boundary speeds and worst support witnesses. A fresh anonymous-role read matched every field in the public release and example. Row-level security remained enabled on all three tables. The anonymous role has no private run read privileges and no table write grants. CI replays all five releases and checks a conflicting Day 005 import.
+
+## 24 December 2026
+
+Day 006 uses the two existing migrations. Its synthetic case records the input ramp, first contact status, peak phase and arc sets. The anonymous-role query matched all release and example fields. Row-level security remained enabled. No anonymous private reads or table write grants. CI replays all six releases and checks a conflicting Day 006 import.

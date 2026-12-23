@@ -41,15 +41,15 @@ jobs:
           done
           psql -X -v ON_ERROR_STOP=1 -f supabase/tests/access.sql
           test "$(psql -XAtc 'select count(*) from auth.users')" = 0
-          for day in 1 2 3 4 5; do
+          for day in 1 2 3 4 5 6; do
             python3 scripts/release_sql.py "$day" > "$RUNNER_TEMP/seed.sql"
             for attempt in 1 2; do
               psql -X -v ON_ERROR_STOP=1 -f "$RUNNER_TEMP/seed.sql"
             done
           done
-          test "$(psql -XAtc 'select count(*) from public.engineering365_examples')" = 5
-          sed 's/Damper-Band-Auditor/Conflicting-Repository/g' "$RUNNER_TEMP/seed.sql" > "$RUNNER_TEMP/conflict.sql"
+          test "$(psql -XAtc 'select count(*) from public.engineering365_examples')" = 6
+          sed 's/Damper-Phase-Atlas/Conflicting-Repository/g' "$RUNNER_TEMP/seed.sql" > "$RUNNER_TEMP/conflict.sql"
           if psql -X -v ON_ERROR_STOP=1 -f "$RUNNER_TEMP/conflict.sql" 2>"$RUNNER_TEMP/error"; then
             exit 1
           fi
-          grep -q 'Release mismatch for day 5' "$RUNNER_TEMP/error"
+          grep -q 'Release mismatch for day 6' "$RUNNER_TEMP/error"

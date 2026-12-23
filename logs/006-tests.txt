@@ -1,0 +1,32 @@
+
+> damper-phase-atlas@1.0.0 test
+> node --test tests/*.test.js
+
+✔ initial rest (2.066382ms)
+✔ linear crossing (0.430461ms)
+✔ interior tangency (0.14513ms)
+✔ negative contact first (0.081101ms)
+✔ outside control hull (0.188864ms)
+✔ overlapping and disjoint arcs (0.284911ms)
+✔ superposition at arbitrary phase (29.78042ms)
+✔ half turn symmetry (15.298878ms)
+✔ zero misses, witness contacts (6.678399ms)
+✔ between-sample excursion (7.538045ms)
+✔ successive enclosures nest in measure (42.356264ms)
+✔ empty and complete contact sets (49.64811ms)
+✔ direct replay consistent with arc membership (226.984674ms)
+✔ reject seconds (0.675786ms)
+✔ reject phase (0.054792ms)
+✔ reject support (0.299421ms)
+✔ reject gap (0.030626ms)
+✔ reject rate (0.039723ms)
+✔ CLI replay and failure (268.951703ms)
+✔ bundle controls and export (57.972627ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 957.664092

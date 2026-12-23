@@ -21,6 +21,10 @@
     {
       "day": 5,
       "task": "For cartridge 20 at 540 RPM derive the critical stiffness multiplier and verify the 2.04446 mm primary amplitude. Repeat at 10% uncertainty."
+    },
+    {
+      "day": 6,
+      "task": "Replay 101 degrees and explain why a 2 kHz displacement scan misses contact at 197.596 ms."
     }
   ],
   "ai_work": [
@@ -43,6 +47,10 @@
     {
       "day": 5,
       "scope": "Vibration model, polynomial speed audit, numerical comparison, web application, documentation and publication"
+    },
+    {
+      "day": 6,
+      "scope": "Transient solver, contact phase bounds, numerical verification, interactive replay, documentation and publication"
     }
   ]
 }
