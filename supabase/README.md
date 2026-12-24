@@ -38,3 +38,7 @@ Day 005 uses the existing migrations. The sample records the simulated input, se
 ## 24 December 2026
 
 Day 006 uses the two existing migrations. Its synthetic case records the input ramp, first contact status, peak phase and arc sets. The anonymous-role query matched all release and example fields. Row-level security remained enabled. No anonymous private reads or table write grants. CI replays all six releases and checks a conflicting Day 006 import.
+
+## 25 December 2026
+
+Day 007 records the synthetic chirp, five candidate summaries, baseline, settings and benchmark data. No schema change. The public-role database read matched the complete payload and the private table remained inaccessible to that role. The example uses mm, ms, Hz, degrees, kN/m, N and J as documented in the standalone solver.

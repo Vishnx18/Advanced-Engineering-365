@@ -41,15 +41,31 @@ jobs:
           done
           psql -X -v ON_ERROR_STOP=1 -f supabase/tests/access.sql
           test "$(psql -XAtc 'select count(*) from auth.users')" = 0
-          for day in 1 2 3 4 5 6; do
+          for day in 1 2 3 4 5 6 7; do
             python3 scripts/release_sql.py "$day" > "$RUNNER_TEMP/seed.sql"
             for attempt in 1 2; do
               psql -X -v ON_ERROR_STOP=1 -f "$RUNNER_TEMP/seed.sql"
             done
           done
-          test "$(psql -XAtc 'select count(*) from public.engineering365_examples')" = 6
-          sed 's/Damper-Phase-Atlas/Conflicting-Repository/g' "$RUNNER_TEMP/seed.sql" > "$RUNNER_TEMP/conflict.sql"
+          test "$(psql -XAtc 'select count(*) from public.engineering365_examples')" = 7
+          sed 's/Damper-Stop-Selector/Conflicting-Repository/g' "$RUNNER_TEMP/seed.sql" > "$RUNNER_TEMP/conflict.sql"
           if psql -X -v ON_ERROR_STOP=1 -f "$RUNNER_TEMP/conflict.sql" 2>"$RUNNER_TEMP/error"; then
             exit 1
           fi
-          grep -q 'Release mismatch for day 6' "$RUNNER_TEMP/error"
+          grep -q 'Release mismatch for day 7' "$RUNNER_TEMP/error"
+  reference-dependencies:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check Day 007 direct test pins against PyPI advisories
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          for name, version in [('numpy','2.3.5'),('scipy','1.17.0'),('playwright','1.62.0')]:
+              with urllib.request.urlopen(f'https://pypi.org/pypi/{name}/{version}/json', timeout=20) as response:
+                  info = json.load(response)
+              assert info['info']['version'] == version
+              active = [v['id'] for v in info['vulnerabilities'] if not v.get('withdrawn')]
+              print(name, version, active)
+              assert not active
+          PY

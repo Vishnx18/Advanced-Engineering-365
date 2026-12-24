@@ -25,6 +25,10 @@
     {
       "day": 6,
       "task": "Replay 101 degrees and explain why a 2 kHz displacement scan misses contact at 197.596 ms."
+    },
+    {
+      "day": 7,
+      "task": "Derive the false-pass depth interval for 20 kN/m and predict the choice at 1.85 mm."
     }
   ],
   "ai_work": [
@@ -51,6 +55,10 @@
     {
       "day": 6,
       "scope": "Transient solver, contact phase bounds, numerical verification, interactive replay, documentation and publication"
+    },
+    {
+      "day": 7,
+      "scope": "Contact dynamics and energy solver, synthetic counterexample, UI, verification, documentation and release"
     }
   ]
 }

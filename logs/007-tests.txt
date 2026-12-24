@@ -1,0 +1,118 @@
+
+up to date in 452ms
+
+> damper-stop-selector@1.0.0 build
+> node scripts/build.js
+
+
+> damper-stop-selector@1.0.0 test
+> node --test tests/*.test.js
+
+✔ discrete work on both sides, crossings and coincident endpoints (1.816887ms)
+✔ analytic no-contact first step in absolute coordinates (25.281022ms)
+✔ opposite phase reverses all relative displacements (20.1855ms)
+✔ zero force at large gap, consistent tie breaking (64.636521ms)
+✔ insufficient depth (153.809815ms)
+✔ exact equality and unsorted objective (1.893495ms)
+✔ false pass and changed choice (1.844693ms)
+✔ energy ledger and midpoint regression (10.017854ms)
+✔ refinement keeps the decision (266.583728ms)
+✔ reject gap Infinity (0.901534ms)
+✔ reject gap 0 (0.105876ms)
+✔ reject depth -1 (0.057455ms)
+✔ reject depth NaN (0.030348ms)
+✔ reject ms 200.5 (0.037444ms)
+✔ reject rate 1300 (0.030787ms)
+✔ reject rate 0 (0.02126ms)
+✔ reject invalid trials (0.204644ms)
+✔ CLI and invalid file (416.562567ms)
+✔ bundle controls and export (5827.731058ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7314.19816
+{
+  "node": "v24.24.0",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "platform": "linux",
+  "settings": {
+    "gap": 1.5,
+    "depth": 1.8,
+    "ms": 350,
+    "rate": 8000
+  },
+  "trials": 15,
+  "full": {
+    "median_ms": 123.75639799999999,
+    "min_ms": 117.44837699999971,
+    "max_ms": 135.56630300000006
+  },
+  "secant": {
+    "median_ms": 1.5015960000000632,
+    "min_ms": 1.2505059999998593,
+    "max_ms": 3.5027530000002116
+  },
+  "midpoint": {
+    "median_ms": 1.521483999999873,
+    "min_ms": 1.3116190000000643,
+    "max_ms": 3.4498249999996915
+  },
+  "maxRSS_KiB_linux": 48308,
+  "refinement": [
+    {
+      "rate": 1000,
+      "force": 36.7565670233224,
+      "residual": 1.2434497875801753e-14,
+      "midpoint_residual": 0.000050678350075439305,
+      "choice": 40,
+      "shortcut": 20
+    },
+    {
+      "rate": 2000,
+      "force": 36.772008014112394,
+      "residual": 4.929390229335695e-14,
+      "midpoint_residual": 0.000018265772863235163,
+      "choice": 40,
+      "shortcut": 20
+    },
+    {
+      "rate": 4000,
+      "force": 36.76992101870812,
+      "residual": 1.8762769116165146e-14,
+      "midpoint_residual": 0.000004347558288153586,
+      "choice": 40,
+      "shortcut": 20
+    },
+    {
+      "rate": 8000,
+      "force": 36.76950692111468,
+      "residual": 8.415490526658687e-14,
+      "midpoint_residual": 6.525332331142053e-7,
+      "choice": 40,
+      "shortcut": 20
+    },
+    {
+      "rate": 16000,
+      "force": 36.77000579963257,
+      "residual": 3.0531133177191805e-14,
+      "midpoint_residual": 1.9642805459962887e-7,
+      "choice": 40,
+      "shortcut": 20
+    },
+    {
+      "rate": 32000,
+      "force": 36.76996895323985,
+      "residual": 6.982192601867609e-13,
+      "midpoint_residual": 7.728343243140756e-8,
+      "choice": 40,
+      "shortcut": 20
+    }
+  ]
+}
+Reference, CLI and build reproduced
+damper-stop-selector@1.0.0
+└── (empty)
